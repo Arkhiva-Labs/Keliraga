@@ -1,0 +1,24 @@
+[package]
+name = "keliraga"
+version = "0.1.0"
+edition = "2024"
+default-run = "keliraga"
+
+[features]
+desktop = ["dep:eframe", "dep:rfd"]
+
+[[bin]]
+name = "keliraga-desktop"
+path = "src/bin/keliraga-desktop.rs"
+required-features = ["desktop"]
+
+[dependencies]
+anyhow = "1"
+eframe = { version = "0.32.3", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"], optional = true }
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+moxcms = "0.8"
+rfd = { version = "0.15.4", optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+tempfile = "3"
