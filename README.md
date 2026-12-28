@@ -52,3 +52,7 @@ Keliraga menargetkan dua hasil yang bisa dipakai secara terpisah. Ilustrator bis
 Apakah latihan dengan gerakan terkontrol membuat model lebih baik dalam menggambar karakter diam? Bandingkan model yang belajar dari layer saja dengan model yang juga belajar dari gerak. Nilai kualitas ilustrasi statis dan kualitas gerakan secara terpisah pada karakter yang tidak digunakan saat latihan.
 
 [Lihat desain eksperimen E06 dan kriteria keputusan](docs/research/E06-motion-constrained-primitive-discovery.md)
+
+## Rencana riset E07
+
+[Belajar membangun karakter dari gambar jadi](docs/research/E07-hierarchical-construction.md) menguji generasi dari siluet kasar hingga layer yang bisa diedit. Mulai dengan 100 ilustrasi yang diizinkan dan geometri sintetis, lalu tingkatkan skala menuju 10.000 gambar latih. Jika akses ke data temporal tersedia, bandingkan latihan memakai gambar akhir saja dengan latihan memakai tahap menggambar dari karya yang sama.
